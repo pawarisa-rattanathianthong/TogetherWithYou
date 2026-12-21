@@ -1,16 +1,93 @@
-# togetherwithyou
+# TogetherWithYou
 
-A new Flutter project.
+## Overview
 
-## Getting Started
+TogetherWithYou is a Flutter-based application designed
+to provide a lighthearted experience through uplifting
+images and cartoon discovery.
 
-This project is a starting point for a Flutter application.
+The project demonstrates mobile application development,
+interactive UI design, state management, and REST API
+integration.
 
-A few resources to get you started if this is your first Flutter project:
+## Features
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Randomized images from 24 local image assets
+- Interactive image refresh
+- Cartoon discovery through an external REST API
+- Cartoon image preview
+- API loading and error handling
+- Multi-page navigation
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Flutter | Application development |
+| Dart | Programming language |
+| Dio | HTTP requests |
+| REST API | External data retrieval |
+| JSON | Data parsing |
+| Material Design | User interface |
+
+## Application Flow
+
+Welcome Page
+→ Random Image Page
+→ Cartoon List
+→ Cartoon Image Preview
+
+## Project Structure
+
+```text
+TogetherWithYou/
+├── lib/
+│   ├── main.dart
+│   └── apicartoon.dart
+├── assets/
+│   └── images/
+├── android/
+├── ios/
+├── web/
+├── pubspec.yaml
+└── README.md
+```
+
+## API Integration
+
+The application retrieves cartoon titles and images
+from the SampleAPIs cartoon endpoint using Dio.
+
+API endpoint:
+https://api.sampleapis.com/cartoons/cartoons2D
+
+## Installation
+
+Requirements:
+- Flutter SDK
+- Dart SDK >= 3.2.2 and < 4.0.0
+
+```bash
+git clone https://github.com/pawarisa-rattanathianthong/togetherwithyou.git
+cd togetherwithyou
+flutter pub get
+flutter run
+```
+
+## Skills Demonstrated
+
+- Flutter and Dart development
+- REST API integration
+- JSON data parsing
+- Asynchronous programming
+- State management using setState
+- UI development
+- Application navigation
+
+## Developer
+
+Pawarisa Rattanathianthong
+
+Computer Science, Silpakorn University
+
+Developed in 2024.
