@@ -97,3 +97,9 @@ Developed in 2024.
 [![TogetherWithYou Demo](https://img.youtube.com/vi/lrFh9_pnJMg/0.jpg)](https://www.youtube.com/watch?v=lrFh9_pnJMg)
 
 [Watch the application demo on YouTube](https://www.youtube.com/watch?v=lrFh9_pnJMg)
+
+## Application Screenshots
+
+| Welcome Page | Random Image | Cartoon API |
+|---|---|---|
+| ![](screenshots/welcome.png) | ![](screenshots/random_image.png) | ![](screenshots/cartoon_api.png) |
